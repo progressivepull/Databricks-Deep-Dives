@@ -20,7 +20,7 @@ The deployment process supports three environments:
 
 ## 2. Deployment Architecture
 
-<img src="Deploy_Code_from_GitHub_Actions_to_Databricks_media/media/image1.png" style="width:4.0in;height:6.0in" />
+<img src="Deploy_Code_from_GitHub_Actions_to_Databricks_media/media/image1.png" style="width:6.5in;height:5.0in" />
 
 ---
 
@@ -52,7 +52,7 @@ Before configuring the deployment pipeline, ensure the following requirements ar
 
 Organize the GitHub repository using the following structure:
 
-<img src="Deploy_Code_from_GitHub_Actions_to_Databricks_media/media/image2.png" style="width:4.0in;height:6.0in" />
+<img src="Deploy_Code_from_GitHub_Actions_to_Databricks_media/media/image2.png" style="width:7.0in;height:6.0in" />
 
 
 ### File Descriptions
@@ -415,7 +415,7 @@ To monitor the deployment:
 
 ### Example Successful Deployment
 
-<img src="Deploy_Code_from_GitHub_Actions_to_Databricks_media/media/image3.png" style="width:4.0in;height:6.0in" />
+<img src="Deploy_Code_from_GitHub_Actions_to_Databricks_media/media/image3.png" style="width:9.0in;height:6.0in" />
 
 If a step fails, review its GitHub Actions logs to identify the error.
 
