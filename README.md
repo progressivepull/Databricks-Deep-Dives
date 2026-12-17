@@ -9,6 +9,8 @@
 
 # Table of Contents
 * [Install With Docker](./Table_of_Contents/Install_With_Docker/Install_With_Docker.md)
+* [Deploy Code from GitHub_Actions to Databricks](./Table_of_Contents/Deploy_Code_from_GitHub_Actions_to_Databricks/Deploy_Code_from_GitHub_Actions_to_Databricks.md)
+* [Databricks CLI Commands Summary](./Table_of_Contents/Databricks_CLI_Commands_Summary/Databricks_CLI_Commands_Summary.md)
 
 # Configuration with GitHub
 
