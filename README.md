@@ -3,9 +3,12 @@
 [Free Edition](https://www.databricks.com/learn/free-edition)
 
 
-# Contents
+# Tutorials
 * [Alex The Analysis](./Alex_The_Analysis/content.md)
 * [Ease With Data-Zero to Hero](./Ease_With_Data-Zero_to_Hero/content.md)
+
+# Table of Contents
+* [Install With Docker](./Table_of_Contents/Install_With_Docker/Install_With_Docker.md)
 
 # Configuration with GitHub
 
